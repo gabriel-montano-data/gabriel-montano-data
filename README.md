@@ -25,5 +25,5 @@ I analyze sales, rentals, and vacancy in the Colombian real estate market, turni
 - Open to Data Analyst opportunities
 
 ## 📫 Contact
-- LinkedIn: link on my profile 👈
+- LinkedIn: https://www.linkedin.com/in/gabriel-montano-data 👈
 - GitHub: [@gabriel-montano-data](https://github.com/gabriel-montano-data)
